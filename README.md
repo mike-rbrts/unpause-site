@@ -1,5 +1,3 @@
 # Unpause website
 
-The pages at https://unpause.r-node.com, hosted on Cloudflare. To publish a change, run this here:
-
-    cf deploy public
+The pages at https://unpause.r-node.com, in `public`. Pushing to `main` publishes them on Cloudflare.
